@@ -6,6 +6,7 @@ Axioma is a block builder for BNB Smart Chain, currently in development.
 
 | Repository | What it does |
 |---|---|
+| [VEM](https://github.com/axiomabuilder/VEM) | Principles for returning value to the people who create it. |
 | [bsc-sandwich-filter-rs](https://github.com/axiomabuilder/bsc-sandwich-filter-rs) | Detects sandwich patterns in BSC bundles. Written in Rust. |
 
 ## Contact
